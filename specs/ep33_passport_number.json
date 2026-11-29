@@ -1,0 +1,38 @@
+{
+ "title_ep": "Ep33 – wrong passport number",
+ "lines": [
+  ["cp1","cp","Visa rule: passport number must match exactly. Max changed two digits.","Visa rule: passport number must match exactly. Max changed two digits."],
+  ["tia1","tia","Max. Why does your form say a different number?","Max. Why does your form say a different number?"],
+  ["max1","max","I upgraded it. Seven is luckier than three.","I upgraded it. Seven is luckier than three."],
+  ["tia2","tia","It's not a lottery ticket. It's your passport!","It's not a lottery ticket. It's your passport!"],
+  ["max2","max","Tia. Numbers are just vibes.","Tia. Numbers are just vibes."],
+  ["off1","off","Passport.","Passport."],
+  ["max3","max","Check it. Same person, better digits.","Check it. Same person, better digits."],
+  ["off2","off","Sir. The number on your form does not exist.","Sir. The number on your form does not exist."],
+  ["max4","max","It exists in my heart!","It exists in my heart!"],
+  ["off3","off","Number mismatch. Rejected.","Number mismatch. Rejected."],
+  ["max5","max","I only improved it a little bit...","I only improved it a little bit..."],
+  ["tia3","tia","Copy it exactly. Then check it twice.","Copy it exactly. Then check it twice."],
+  ["cp2","cp","Copy me correctly, check krosz dot com. I'm a passport, not a Sudoku!","Copy me correctly, check krosz.com. I'm a passport, not a Sudoku!"]
+ ],
+ "ann": {
+  "max1": "digit upgrade: 3 → 7",
+  "tia2": "lottery? no.",
+  "off1": "Reading digit by digit.",
+  "max3": "better digits (his claim)",
+  "off2": "number: not found",
+  "max4": "exists in heart only",
+  "max5": "Edited. Invalid.",
+  "tia3": "Copy. Paste. Check twice.",
+  "cp2": "I have seen things."
+ },
+ "hook": ["VISA RULE:","EXACT NO.","MAX'S FORM:","LUCKY DIGIT"],
+ "hook_size": 150,
+ "ticker": "MAN 'UPGRADES' HIS PASSPORT NUMBER   +++   CALLS IT 'LUCKY'   +++   EMBASSY: 'THAT NUMBER DOES NOT EXIST'   +++   ",
+ "title": ["WRONG","NUMBER"],
+ "title_sub": "(copy it exactly)",
+ "freeze": "this man upgraded his number",
+ "stamp": ["WRONG NO.","REJECTED."],
+ "teaser": "Next: The interview answers. (Max again.)",
+ "caption": "Rejection reason of the day: a passport number that doesn't match the form. Max 'upgraded' two digits for luck. 🎰\nCopy details exactly as in your passport and check the rules on krosz.com before you apply.\nVisa rules vary by country. AI-generated animation.\n#visa #visarejection #indiantravel #krosz #travelmemes #passport"
+}
