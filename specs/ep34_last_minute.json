@@ -1,0 +1,38 @@
+{
+ "title_ep": "Ep34 – applied last minute",
+ "lines": [
+  ["cp1","cp","Visa rule: apply early. Max applied the night before his flight.","Visa rule: apply early. Max applied the night before his flight."],
+  ["tia1","tia","Max. When is your flight?","Max. When is your flight?"],
+  ["max1","max","Tomorrow morning. Visa? I'll get it tonight.","Tomorrow morning. Visa? I'll get it tonight."],
+  ["tia2","tia","Visas are not Zomato. Nobody delivers in ten minutes.","Visas are not Zomato. Nobody delivers in ten minutes."],
+  ["max2","max","Tia. Deadlines are just suggestions.","Tia. Deadlines are just suggestions."],
+  ["off1","off","Application date.","Application date."],
+  ["max3","max","Yesterday. Peak planning, honestly.","Yesterday. Peak planning."],
+  ["off2","off","Sir. Your flight leaves in nine hours.","Sir. Your flight leaves in nine hours."],
+  ["max4","max","Can you stamp faster? Please?","Can you stamp faster? Please?"],
+  ["off3","off","Too late. Rejected.","Too late. Rejected."],
+  ["max5","max","The airline said boarding is forever...","The airline said boarding is forever..."],
+  ["tia3","tia","Apply early. Your suitcase can wait.","Apply early. Your suitcase can wait."],
+  ["cp2","cp","Start early, check krosz dot com. I'm a passport, not a time machine!","Start early, check krosz.com. I'm a passport, not a time machine!"]
+ ],
+ "ann": {
+  "max1": "flight: tomorrow 6 AM",
+  "tia2": "visa ≠ food delivery",
+  "off1": "Checking the date.",
+  "max3": "applied: last night",
+  "off2": "flight in 9 hours",
+  "max4": "begging the stamp",
+  "max5": "boarding: not for him",
+  "tia3": "Apply early. Always.",
+  "cp2": "Zero time machines."
+ },
+ "hook": ["VISA RULE:","APPLY EARLY","MAX'S PLAN:","FLIGHT: TMRW"],
+ "hook_size": 120,
+ "ticker": "MAN APPLIES FOR VISA NIGHT BEFORE FLIGHT   +++   CALLS IT 'PEAK PLANNING'   +++   EMBASSY: 'TOO LATE'   +++   ",
+ "title": ["TOO","LATE"],
+ "title_sub": "(apply early)",
+ "freeze": "visa tonight, flight tomorrow",
+ "stamp": ["TOO LATE","REJECTED."],
+ "teaser": "Next: The interview answers. (Max again.)",
+ "caption": "Rejection reason of the day: applying at the last minute. Max applied the night before his flight and called it 'peak planning'. ⏰\nApply early, check processing times and the rules on krosz.com before you book flights.\nVisa rules vary by country. AI-generated animation.\n#visa #visarejection #indiantravel #krosz #travelmemes #passport"
+}
