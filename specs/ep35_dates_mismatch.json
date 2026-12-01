@@ -1,0 +1,38 @@
+{
+ "title_ep": "Ep35 – travel dates mismatch",
+ "lines": [
+  ["cp1","cp","Visa rule: dates must match. Max's documents have three different trips.","Visa rule: dates must match. Max's documents have three different trips."],
+  ["tia1","tia","Max. Your flight says June. Your hotel says August.","Max. Your flight says June. Your hotel says August."],
+  ["max1","max","Flexible vibes, Tia. I'm a free spirit.","Flexible vibes, Tia. I'm a free spirit."],
+  ["tia2","tia","And your form says March. Of a different year!","And your form says March. Of a different year!"],
+  ["max2","max","...Time is a social construct.","...Time is a social construct."],
+  ["off1","off","Travel dates.","Travel dates."],
+  ["max3","max","Pick any. I'm very easygoing.","Pick any. I'm very easygoing."],
+  ["off2","off","Sir. Your hotel checks out before you check in.","Sir. Your hotel checks out before you check in."],
+  ["max4","max","So I time travel? Cool?","So I time travel? Cool?"],
+  ["off3","off","Dates mismatch. Rejected.","Dates mismatch. Rejected."],
+  ["max5","max","Even the calendar left me on read...","Even the calendar left me on read..."],
+  ["tia3","tia","One trip. One set of dates. Everywhere.","One trip. One set of dates. Everywhere."],
+  ["cp2","cp","Match your dates, check krosz dot com. I'm a passport, not Doctor Who!","Match your dates, check krosz.com. I'm a passport, not Doctor Who!"]
+ ],
+ "ann": {
+  "max1": "flight: June",
+  "tia2": "form: March (2019?)",
+  "off1": "Checking the dates.",
+  "max3": "dates: optional",
+  "off2": "checkout before check-in",
+  "max4": "time travel: pending",
+  "max5": "calendar: seen, no reply",
+  "tia3": "Same dates. Everywhere.",
+  "cp2": "Zero Tardis."
+ },
+ "hook": ["VISA RULE:","DATES MATCH","MAX'S DATES:","ALL DIFFERENT"],
+ "hook_size": 110,
+ "ticker": "MAN SUBMITS THREE DIFFERENT TRAVEL DATES   +++   CALLS IT 'FLEXIBLE VIBES'   +++   EMBASSY: 'PICK ONE'   +++   ",
+ "title": ["DATES","MISMATCH"],
+ "title_sub": "(pick one trip)",
+ "freeze": "three dates. one trip.",
+ "stamp": ["DATES OFF.","NO VISA."],
+ "teaser": "Next: The interview answers. (Max again.)",
+ "caption": "Rejection reason of the day: travel dates that don't match. Flight said June, hotel said August, the form said March. Max called it 'flexible vibes'. 📅\nKeep the dates on your flight, hotel and form consistent, and check the rules on krosz.com before you apply.\nVisa rules vary by country. AI-generated animation.\n#visa #visarejection #indiantravel #krosz #travelmemes #passport"
+}
