@@ -1,0 +1,38 @@
+{
+ "title_ep": "Ep36 – missing health certificate",
+ "lines": [
+  ["cp1","cp","Some visas need a health certificate. Max brought a feeling.","Some visas need a health certificate. Max brought a feeling."],
+  ["tia1","tia","Max, where's the vaccination certificate?","Max, where's the vaccination certificate?"],
+  ["max1","max","I feel super healthy, Tia. Trust the glow.","I feel super healthy, Tia. Trust the glow."],
+  ["tia2","tia","The embassy wants a paper. Not a glow.","The embassy wants a paper. Not a glow."],
+  ["max2","max","I drank a lot of water yesterday. Basically a doctor.","I drank a lot of water yesterday. Basically a doctor."],
+  ["off1","off","Health certificate.","Health certificate."],
+  ["max3","max","Check my gym selfie. Peak health.","Check my gym selfie. Peak health."],
+  ["off2","off","Sir. A mirror selfie is not a medical record.","Sir. A mirror selfie is not a medical record."],
+  ["max4","max","But I have good lighting?!","But I have good lighting?!"],
+  ["off3","off","No health proof. Rejected.","No health proof. Rejected."],
+  ["max5","max","Even my immune system ghosted me...","Even my immune system ghosted me..."],
+  ["tia3","tia","Read the checklist. The health papers are on it.","Read the checklist. The health papers are on it."],
+  ["cp2","cp","Check the health rules on krosz dot com. I'm a passport, not a pharmacy!","Check the health rules on krosz.com. I'm a passport, not a pharmacy!"]
+ ],
+ "ann": {
+  "max1": "proof: vibes",
+  "tia2": "paper > glow",
+  "off1": "Checking the health papers.",
+  "max3": "evidence: gym selfie",
+  "off2": "selfie ≠ medical record",
+  "max4": "lighting: excellent",
+  "max5": "immune system: left on read",
+  "tia3": "Read the checklist.",
+  "cp2": "Zero prescriptions."
+ },
+ "hook": ["VISA RULE:","HEALTH PROOF","MAX'S PROOF:","A GLOW"],
+ "hook_size": 110,
+ "ticker": "MAN SKIPS HEALTH CERTIFICATE   +++   SUBMITS GYM SELFIE INSTEAD   +++   EMBASSY: 'THAT'S A MIRROR'   +++   ",
+ "title": ["NO HEALTH","PAPERS"],
+ "title_sub": "(selfie submitted)",
+ "freeze": "feels healthy. no certificate.",
+ "stamp": ["NO PROOF.","NO VISA."],
+ "teaser": "Next: The interview answers. (Max again.)",
+ "caption": "Rejection reason of the day: a missing health or vaccination certificate. Max brought a gym mirror selfie as medical proof. 🤒\nSome destinations ask for health documents, so check the rules for your route on krosz.com before you apply.\nVisa rules vary by country. AI-generated animation.\n#visa #visarejection #indiantravel #krosz #travelmemes #passport"
+}
