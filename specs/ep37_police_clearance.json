@@ -1,0 +1,114 @@
+{
+ "title_ep": "Ep37 – missing police clearance certificate",
+ "lines": [
+  [
+   "cp1",
+   "cp",
+   "Some visas need a police clearance certificate. Max brought a mood.",
+   "Some visas need a police clearance certificate. Max brought a mood."
+  ],
+  [
+   "tia1",
+   "tia",
+   "Max, where's your police clearance certificate?",
+   "Max, where's your police clearance certificate?"
+  ],
+  [
+   "max1",
+   "max",
+   "I'm a good boy, Tia. Everyone knows.",
+   "I'm a good boy, Tia. Everyone knows."
+  ],
+  [
+   "tia2",
+   "tia",
+   "Everyone isn't a police station!",
+   "Everyone isn't a police station!"
+  ],
+  [
+   "max2",
+   "max",
+   "My mom says I'm a gem. Notarised by her.",
+   "My mom says I'm a gem. Notarised by her."
+  ],
+  [
+   "off1",
+   "off",
+   "Clearance certificate.",
+   "Clearance certificate."
+  ],
+  [
+   "max3",
+   "max",
+   "Here. A WhatsApp status. 'Zero crimes, only vibes.'",
+   "Here. A WhatsApp status. 'Zero crimes, only vibes.'"
+  ],
+  [
+   "off2",
+   "off",
+   "Sir. A status is not a police record.",
+   "Sir. A status is not a police record."
+  ],
+  [
+   "max4",
+   "max",
+   "But it has hearts and a sunset?!",
+   "But it has hearts and a sunset?!"
+  ],
+  [
+   "off3",
+   "off",
+   "No certificate. Rejected.",
+   "No certificate. Rejected."
+  ],
+  [
+   "max5",
+   "max",
+   "The police didn't even know me...",
+   "The police didn't even know me..."
+  ],
+  [
+   "tia3",
+   "tia",
+   "Because you never asked them. Read the checklist.",
+   "Because you never asked them. Read the checklist."
+  ],
+  [
+   "cp2",
+   "cp",
+   "Check the document list on krosz dot com. I'm a passport, not a police station!",
+   "Check the document list on krosz.com. I'm a passport, not a police station!"
+  ]
+ ],
+ "ann": {
+  "max1": "character: self-certified",
+  "tia2": "bestie... no",
+  "off1": "Checking the police papers.",
+  "max3": "evidence: WhatsApp status",
+  "off2": "status ≠ record",
+  "max4": "sunset: included",
+  "max5": "zero police. zero papers.",
+  "tia3": "Read the checklist.",
+  "cp2": "Zero handcuffs."
+ },
+ "hook": [
+  "VISA RULE:",
+  "POLICE PAPER",
+  "MAX'S PROOF:",
+  "GOOD VIBES"
+ ],
+ "hook_size": 120,
+ "ticker": "MAN SKIPS POLICE CLEARANCE   +++   SUBMITS WHATSAPP STATUS INSTEAD   +++   EMBASSY: 'THAT'S A SUNSET'   +++   ",
+ "title": [
+  "NO POLICE",
+  "PAPER"
+ ],
+ "title_sub": "(status submitted)",
+ "freeze": "clean vibes. no certificate.",
+ "stamp": [
+  "NO PAPER.",
+  "NO VISA."
+ ],
+ "teaser": "Next: The interview answers. (Max again.)",
+ "caption": "Rejection reason of the day: a missing police clearance certificate. Max brought a WhatsApp status with a sunset as proof. 🌅\nSome visas ask for one, so check the document list for your route on krosz.com before you apply.\nVisa rules vary by country. AI-generated animation.\n#visa #visarejection #indiantravel #krosz #travelmemes #passport"
+}
