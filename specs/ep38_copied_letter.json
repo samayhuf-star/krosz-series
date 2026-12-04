@@ -1,0 +1,38 @@
+{
+ "title_ep": "Ep38 – copy-pasted cover letter",
+ "lines": [
+  ["cp1","cp","A cover letter should explain your trip. Max's explains someone else's.","A cover letter should explain your trip. Max's explains someone else's."],
+  ["tia1","tia","Max, did you write your own cover letter?","Max, did you write your own cover letter?"],
+  ["max1","max","Obviously. I found it online. Very personal.","Obviously. I found it online. Very personal."],
+  ["tia2","tia","Did you at least change the name?","Did you at least change the name?"],
+  ["max2","max","I changed the font. That's basically authorship.","I changed the font. That's basically authorship."],
+  ["off1","off","Cover letter.","Cover letter."],
+  ["max3","max","Dear Sir. I am Priya, a doctor from Canada.","Dear Sir. I am Priya, a doctor from Canada."],
+  ["off2","off","Sir. You are not Priya. Or a doctor.","Sir. You are not Priya. Or a doctor."],
+  ["max4","max","She writes so well though!","She writes so well though!"],
+  ["off3","off","Copied letter. Rejected.","Copied letter. Rejected."],
+  ["max5","max","Priya got the visa. Priya!","Priya got the visa. Priya!"],
+  ["tia3","tia","Priya wrote her own. Try it sometime.","Priya wrote her own. Try it sometime."],
+  ["cp2","cp","Check the document list on krosz dot com. Ctrl C, Ctrl V is not a personality!","Check the document list on krosz.com. Ctrl C, Ctrl V is not a personality!"]
+ ],
+ "ann": {
+  "max1": "source: random website",
+  "tia2": "bestie... please",
+  "off1": "Reading the letter.",
+  "max3": "wrong name: included",
+  "off2": "you ≠ Priya",
+  "max4": "plagiarism, but cute",
+  "max5": "Priya: 1. Max: 0.",
+  "tia3": "Write your own.",
+  "cp2": "Paste responsibly."
+ },
+ "hook": ["VISA RULE:","OWN LETTER","MAX'S LETTER:","PRIYA'S LETTER"],
+ "hook_size": 120,
+ "ticker": "MAN COPY-PASTES COVER LETTER   +++   FORGETS TO CHANGE THE NAME   +++   EMBASSY: 'WHO IS PRIYA?'   +++   ",
+ "title": ["WHO IS","PRIYA?"],
+ "title_sub": "(not Max, apparently)",
+ "freeze": "he changed only the font",
+ "stamp": ["COPIED.","NO VISA."],
+ "teaser": "Next: Another Max masterpiece. (Max again.)",
+ "caption": "Rejection reason of the day: a copy-pasted cover letter. Max found one online and only changed the font. ✍️\nWrite your own, and check the document list for your route on krosz.com before you apply.\nVisa rules vary by country. AI-generated animation.\n#visa #visarejection #indiantravel #krosz #travelmemes #passport"
+}
