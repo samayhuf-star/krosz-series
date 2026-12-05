@@ -1,0 +1,38 @@
+{
+ "title_ep": "Ep39 – visa interview script",
+ "lines": [
+  ["cp1","cp","Max has a visa interview. His plan: read every answer off his phone.","Max has a visa interview. His plan: read every answer off his phone."],
+  ["tia1","tia","Max. The officer can literally see your phone.","Max. The officer can literally see your phone."],
+  ["max1","max","It's a teleprompter. Very professional. Very premium.","It's a teleprompter. Very professional. Very premium."],
+  ["tia2","tia","They want to hear YOU. Not a chatbot.","They want to hear YOU. Not a chatbot."],
+  ["max2","max","...The chatbot is more confident than me, Tia.","...The chatbot is more confident than me, Tia."],
+  ["off1","off","Why are you travelling?","Why are you travelling?"],
+  ["max3","max","One second. Scrolling. Loading. Buffering.","One second. Scrolling. Loading. Buffering."],
+  ["off2","off","Sir, you are reading. Aloud. Word for word.","Sir, you are reading. Aloud. Word for word."],
+  ["max4","max","It says here I love your country. Deeply.","It says here I love your country. Deeply."],
+  ["off3","off","Rejected. Next.","Rejected. Next."],
+  ["max5","max","But the script was so well written...","But the script was so well written..."],
+  ["tia3","tia","Told you. Know your own story. Zero scrolling.","Told you. Know your own story. Zero scrolling."],
+  ["cp2","cp","Prepare for your interview with krosz dot com. Your phone can't blink for you!","Prepare for your interview with krosz.com. Your phone can't blink for you!"]
+ ],
+ "ann": {
+  "max1": "teleprompter mode",
+  "tia2": "bestie... no",
+  "off1": "Day 12 of 'tomorrow'.",
+  "max3": "loading... 47%",
+  "off2": "interview ≠ audiobook",
+  "max4": "script love: unverified",
+  "max5": "He trusted the script.",
+  "tia3": "Receipts: attached.",
+  "cp2": "I have seen things."
+ },
+ "hook": ["INTERVIEW RULE:","BE YOURSELF","MAX'S PLAN:","PHONE SCRIPT"],
+ "hook_size": 120,
+ "ticker": "MAN READS VISA INTERVIEW ANSWERS FROM PHONE   +++   CALLS IT 'TELEPROMPTER'   +++   OFFICER: 'SIR, PLEASE'   +++   ",
+ "title": ["OFFICER","NOTICED"],
+ "title_sub": "(he did not blink once)",
+ "freeze": "he is reading from his phone",
+ "stamp": ["SCRIPTED.","NO VISA."],
+ "teaser": "Next: The 'confident' handshake. (Max again.)",
+ "caption": "Rejection reason of the day: visa interview answers that sound scripted. Max's plan: read everything off his phone. 📱\nPrepare your own story with krosz.com before the interview.\nVisa rules vary by country. AI-generated animation.\n#visa #visarejection #visainterview #indiantravel #krosz #travelmemes #passport"
+}
