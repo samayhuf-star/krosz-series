@@ -1,0 +1,38 @@
+{
+ "title_ep": "Ep40 – missing pages",
+ "lines": [
+  ["cp1","cp","Document rule: submit all pages. Max submitted page one. Of twelve.","Document rule: submit ALL pages. Max submitted page 1. Of 12."],
+  ["tia1","tia","Max. Where are pages two to twelve?","Max. Where are pages 2 to 12?"],
+  ["max1","max","Page one has the vibe. The rest is just filler.","Page 1 has the vibe. The rest is just filler."],
+  ["tia2","tia","The bank statement has twelve pages. You sent a cover photo!","The bank statement has 12 pages. You sent a cover photo!"],
+  ["max2","max","...It was a really good cover, Tia.","...It was a really good cover, Tia."],
+  ["off1","off","Documents.","Documents."],
+  ["max3","max","Here. Page one. Spoiler: the ending is great.","Here. Page one. Spoiler: the ending is great."],
+  ["off2","off","Sir. This is a visa file, not a Netflix trailer.","Sir. This is a visa file, not a Netflix trailer."],
+  ["max4","max","But the trailer is so intriguing!","But the trailer is so intriguing!"],
+  ["off3","off","File incomplete. Next.","File incomplete. Next."],
+  ["max5","max","They didn't even ask for season two...","They didn't even ask for season two..."],
+  ["tia3","tia","Told you. Every page. Every time.","Told you. Every page. Every time."],
+  ["cp2","cp","Check the document checklist on krosz dot com. Don't leave me on a cliffhanger!","Check the document checklist on krosz.com. Don't leave me on a cliffhanger!"]
+ ],
+ "ann": {
+  "max1": "page 1 = whole story",
+  "tia2": "bestie... 1 of 12?",
+  "off1": "Day 12 of 'tomorrow'.",
+  "max3": "trailer only",
+  "off2": "visa ≠ Netflix",
+  "max4": "plot twist: rejected",
+  "max5": "He wanted a sequel.",
+  "tia3": "Receipts: all 12 pages.",
+  "cp2": "I have seen things."
+ },
+ "hook": ["DOCUMENT RULE:","ALL PAGES","MAX SENT:","PAGE 1 OF 12"],
+ "hook_size": 120,
+ "ticker": "MAN SUBMITS PAGE 1 OF 12   +++   CALLS IT 'THE TRAILER'   +++   EMBASSY: 'WHERE IS THE MOVIE'   +++   ",
+ "title": ["INCOMPLETE","FILE"],
+ "title_sub": "(the sequel never came)",
+ "freeze": "this man sent 1 page of 12",
+ "stamp": ["MISSING","PAGES."],
+ "teaser": "Next: The mystery of the missing stamp. (Max again.)",
+ "caption": "Rejection reason of the day: incomplete documents. Rule: submit all pages. Max: page 1 of 12. 📄\nCheck the document checklist on krosz.com before you apply.\nVisa rules vary by country. AI-generated animation.\n#visa #visarejection #indiantravel #krosz #travelmemes #passport"
+}
