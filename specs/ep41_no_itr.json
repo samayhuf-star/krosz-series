@@ -1,0 +1,38 @@
+{
+ "title_ep": "Ep41 – no income tax returns",
+ "lines": [
+  ["cp1","cp","Document rule: show income tax returns. Max's proof of income: Instagram likes.","Document rule: show income tax returns. Max's proof of income: Instagram likes."],
+  ["tia1","tia","Max. Where are your tax returns?","Max. Where are your tax returns?"],
+  ["max1","max","Taxes? My income is pure positive energy.","Taxes? My income is pure positive energy."],
+  ["tia2","tia","The embassy wants papers. Not your follower count!","The embassy wants papers. Not your follower count!"],
+  ["max2","max","...Two hundred likes is a salary, Tia.","...200 likes is a salary, Tia."],
+  ["off1","off","Income proof.","Income proof."],
+  ["max3","max","Here. A screenshot of my best reel.","Here. A screenshot of my best reel."],
+  ["off2","off","Sir. This is a visa file, not a brand deal.","Sir. This is a visa file, not a brand deal."],
+  ["max4","max","But it has great engagement!","But it has great engagement!"],
+  ["off3","off","Proof missing. Next.","Proof missing. Next."],
+  ["max5","max","They didn't even like the reel...","They didn't even like the reel..."],
+  ["tia3","tia","Told you. Real papers. Real taxes.","Told you. Real papers. Real taxes."],
+  ["cp2","cp","Check the income proof list on krosz dot com. Likes don't pay my airfare!","Check the income proof list on krosz.com. Likes don't pay my airfare!"]
+ ],
+ "ann": {
+  "max1": "income: vibes",
+  "tia2": "bestie... likes?",
+  "off1": "Day 13 of 'later'.",
+  "max3": "screenshot = proof",
+  "off2": "visa ≠ brand deal",
+  "max4": "engagement (disputed)",
+  "max5": "He trusted the likes.",
+  "tia3": "Receipts: attached.",
+  "cp2": "I have seen things."
+ },
+ "hook": ["VISA RULE:","SHOW TAXES","MAX'S PROOF:","200 LIKES"],
+ "hook_size": 150,
+ "ticker": "MAN SUBMITS INSTAGRAM LIKES AS INCOME PROOF   +++   CALLS IT 'ENGAGEMENT'   +++   EMBASSY: 'PAPERS PLEASE'   +++   ",
+ "title": ["EMBASSY","REPLIES"],
+ "title_sub": "(it wanted real papers)",
+ "freeze": "this man sent likes as income",
+ "stamp": ["NO PROOF.","NO VISA."],
+ "teaser": "Next: The cover letter chaos. (Max again.)",
+ "caption": "Rejection reason of the day: no income proof. Rule: show your tax returns. Max: 200 likes. 📉\nCheck the income proof list on krosz.com before you apply.\nVisa rules vary by country. AI-generated animation.\n#visa #visarejection #indiantravel #krosz #travelmemes #passport"
+}
