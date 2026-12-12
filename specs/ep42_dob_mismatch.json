@@ -1,0 +1,38 @@
+{
+ "title_ep": "Ep42 – date of birth mismatch",
+ "lines": [
+  ["cp1","cp","Form rule: birth date must match the passport. Max's birth date: his vibe age.","Form rule: birth date must match the passport. Max's birth date: his vibe age."],
+  ["tia1","tia","Max. Why does your form say you're twenty-one?","Max. Why does your form say you're 21?"],
+  ["max1","max","Because mentally, I peaked at twenty-one.","Because mentally, I peaked at 21."],
+  ["tia2","tia","Your passport says twenty-seven. Passports don't do vibes!","Your passport says 27. Passports don't do vibes!"],
+  ["max2","max","...Age is just a number, Tia.","...Age is just a number, Tia."],
+  ["off1","off","Date of birth.","Date of birth."],
+  ["max3","max","Same as my passport. Spiritually.","Same as my passport. Spiritually."],
+  ["off2","off","Sir. Time travel is not a document.","Sir. Time travel is not a document."],
+  ["max4","max","But I feel so young!","But I feel so young!"],
+  ["off3","off","Details mismatch. Next.","Details mismatch. Next."],
+  ["max5","max","They didn't even say I look twenty-one...","They didn't even say I look 21..."],
+  ["tia3","tia","Told you. Copy the passport. Exactly.","Told you. Copy the passport. Exactly."],
+  ["cp2","cp","Check the form checklist on krosz dot com. I don't age, but my pages do!","Check the form checklist on krosz.com. I don't age, but my pages do!"]
+ ],
+ "ann": {
+  "max1": "age: vibes only",
+  "tia2": "bestie... who's 21?",
+  "off1": "Day 14 of 'later'.",
+  "max3": "spiritually matches",
+  "off2": "visa ≠ time machine",
+  "max4": "feeling young (disputed)",
+  "max5": "He trusted the vibes.",
+  "tia3": "Receipts: attached.",
+  "cp2": "I have seen things."
+ },
+ "hook": ["FORM RULE:","MATCH DOB","MAX'S AGE:","VIBE AGE"],
+ "hook_size": 150,
+ "ticker": "MAN WRITES 'VIBE AGE' ON VISA FORM   +++   CALLS IT 'SPIRITUALLY ACCURATE'   +++   EMBASSY: 'CHECK PASSPORT'   +++   ",
+ "title": ["EMBASSY","REPLIES"],
+ "title_sub": "(it checked the passport)",
+ "freeze": "this man lied about his age",
+ "stamp": ["DOB WRONG.","NO VISA."],
+ "teaser": "Next: The photocopy problem. (Max again.)",
+ "caption": "Rejection reason of the day: date of birth doesn't match the passport. Rule: copy it exactly. Max: his vibe age. 🎂\nCheck the form checklist on krosz.com before you apply.\nVisa rules vary by country. AI-generated animation.\n#visa #visarejection #indiantravel #krosz #travelmemes #passport"
+}
