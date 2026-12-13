@@ -1,0 +1,114 @@
+{
+ "title_ep": "Ep43 – photocopy only",
+ "lines": [
+  [
+   "cp1",
+   "cp",
+   "Document rule: bring originals where asked. Max brought a photocopy of a photocopy.",
+   "Document rule: bring originals where asked. Max brought a photocopy of a photocopy."
+  ],
+  [
+   "tia1",
+   "tia",
+   "Max. Where are your original documents?",
+   "Max. Where are your original documents?"
+  ],
+  [
+   "max1",
+   "max",
+   "At home. I brought the vibes of them.",
+   "At home. I brought the vibes of them."
+  ],
+  [
+   "tia2",
+   "tia",
+   "This copy is so faded, it's basically a ghost!",
+   "This copy is so faded, it's basically a ghost!"
+  ],
+  [
+   "max2",
+   "max",
+   "...Ghosts have great credibility, Tia.",
+   "...Ghosts have great credibility, Tia."
+  ],
+  [
+   "off1",
+   "off",
+   "Originals.",
+   "Originals."
+  ],
+  [
+   "max3",
+   "max",
+   "Here. A copy of a copy of a copy.",
+   "Here. A copy of a copy of a copy."
+  ],
+  [
+   "off2",
+   "off",
+   "Sir. This is a smudge with a signature.",
+   "Sir. This is a smudge with a signature."
+  ],
+  [
+   "max4",
+   "max",
+   "But I photocopied it with love!",
+   "But I photocopied it with love!"
+  ],
+  [
+   "off3",
+   "off",
+   "Originals missing. Next.",
+   "Originals missing. Next."
+  ],
+  [
+   "max5",
+   "max",
+   "They didn't even say the smudge was cute...",
+   "They didn't even say the smudge was cute..."
+  ],
+  [
+   "tia3",
+   "tia",
+   "Told you. Originals, where asked. Always.",
+   "Told you. Originals, where asked. Always."
+  ],
+  [
+   "cp2",
+   "cp",
+   "Check the document checklist on krosz dot com. Some of us are originals, Max!",
+   "Check the document checklist on krosz.com. Some of us are originals, Max!"
+  ]
+ ],
+ "ann": {
+  "max1": "originals: vibes only",
+  "tia2": "bestie... is that a ghost?",
+  "off1": "Day 15 of 'sometime'.",
+  "max3": "copy x3 (quality: ghost)",
+  "off2": "visa ≠ smudge art",
+  "max4": "made with love (disputed)",
+  "max5": "He trusted the smudge.",
+  "tia3": "Receipts: attached.",
+  "cp2": "I have seen things."
+ },
+ "hook": [
+  "DOCUMENT RULE:",
+  "BRING ORIGINALS",
+  "MAX'S DOCS:",
+  "COPY OF COPY"
+ ],
+ "hook_size": 120,
+ "ticker": "MAN BRINGS PHOTOCOPY OF A PHOTOCOPY   +++   CALLS IT 'VINTAGE'   +++   EMBASSY: 'WHERE IS THE ORIGINAL'   +++   ",
+ "title": [
+  "EMBASSY",
+  "REPLIES"
+ ],
+ "title_sub": "(it asked for the original)",
+ "freeze": "this man brought a ghost copy",
+ "stamp": [
+  "NO ORIGINAL.",
+  "NO VISA."
+ ],
+ "teaser": "Next: The mystery. (Max again.)",
+ "caption": "Rejection reason of the day: only photocopies, no originals where required. Rule: bring originals when asked. Max: a copy of a copy of a copy. 📄\nCheck the document checklist on krosz.com before you apply.\nVisa rules vary by country. AI-generated animation.\n#visa #visarejection #indiantravel #krosz #travelmemes #passport"
+}
