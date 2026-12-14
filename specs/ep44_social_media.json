@@ -1,0 +1,38 @@
+{
+ "title_ep": "Ep44 – bio contradicts application",
+ "lines": [
+  ["cp1","cp","Rule: your story must match everywhere. Max's bio says moving abroad forever.","Rule: your story must match everywhere. Max's bio says moving abroad forever."],
+  ["tia1","tia","Max. Your form says five-day holiday.","Max. Your form says five-day holiday."],
+  ["max1","max","Yes. Five days. Then forever.","Yes. Five days. Then forever."],
+  ["tia2","tia","Your bio says 'Bye India, new life loading'!","Your bio says 'Bye India, new life loading'!"],
+  ["max2","max","That's called branding, Tia.","That's called branding, Tia."],
+  ["off1","off","Mr. Max. Your profile, please.","Mr. Max. Your profile, please."],
+  ["max3","max","Public. Four hundred posts of me packing.","Public. Four hundred posts of me packing."],
+  ["off2","off","Sir. You are returning in five days or never?","Sir. You are returning in five days or never?"],
+  ["max4","max","Both! Is that a bad answer?","Both! Is that a bad answer?"],
+  ["off3","off","Return doubtful. Next.","Return doubtful. Next."],
+  ["max5","max","But my reels got so much engagement...","But my reels got so much engagement..."],
+  ["tia3","tia","Told you. Keep your story consistent. Everywhere.","Told you. Keep your story consistent. Everywhere."],
+  ["cp2","cp","Check the application tips on krosz dot com. Delete the drama, not the passport!","Check the application tips on krosz.com. Delete the drama, not the passport!"]
+ ],
+ "ann": {
+  "max1": "5 days. then forever.",
+  "tia2": "bio: new life loading",
+  "off1": "he checked the profile.",
+  "max3": "400 posts of packing",
+  "off2": "return plan: unclear",
+  "max4": "both. obviously.",
+  "max5": "Engagement over embassy.",
+  "tia3": "Receipts: public.",
+  "cp2": "Delete the drama."
+ },
+ "hook": ["FORM SAYS:","5-DAY TRIP","HIS BIO SAYS:","MOVING ABROAD"],
+ "hook_size": 120,
+ "ticker": "MAN APPLIES FOR 5-DAY TRIP   +++   BIO SAYS 'BYE INDIA FOREVER'   +++   OFFICER: 'I CAN READ'   +++   ",
+ "title": ["THE BIO","SAID IT"],
+ "title_sub": "(the officer can scroll)",
+ "freeze": "his bio told the officer all",
+ "stamp": ["RETURN?","DOUBTFUL."],
+ "teaser": "Next: The plot twist. (Max again.)",
+ "caption": "Rejection reason of the day: doubts that you'll return, because your application and your public profile tell two different stories. Max: 5-day trip on the form, 'new life loading' in the bio. 📱\nKeep your story consistent everywhere. Tips on krosz.com before you apply.\nVisa rules vary by country. AI-generated animation.\n#visa #visarejection #indiantravel #krosz #travelmemes #passport"
+}
