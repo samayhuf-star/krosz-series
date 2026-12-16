@@ -1,0 +1,38 @@
+{
+ "title_ep": "Ep46 – unreachable contact details",
+ "lines": [
+  ["cp1","cp","Rule: give working contact details. Max gave his old SIM.","Rule: give working contact details. Max gave his old SIM."],
+  ["tia1","tia","Max. Is that your real phone number on the form?","Max. Is that your real phone number on the form?"],
+  ["max1","max","Yes. My old SIM. Very nostalgic.","Yes. My old SIM. Very nostalgic."],
+  ["tia2","tia","That SIM lives in a drawer. Switched off.","That SIM lives in a drawer. Switched off."],
+  ["max2","max","So they'll leave a voicemail. Classy.","So they'll leave a voicemail. Classy."],
+  ["off1","off","Mr. Max. We called you three times.","Mr. Max. We called you three times."],
+  ["max3","max","Unknown numbers go to my 'ignore forever' folder.","Unknown numbers go to my 'ignore forever' folder."],
+  ["off2","off","We are the embassy. About your visa.","We are the embassy. About your visa."],
+  ["max4","max","THAT was you? I thought it was spam!","THAT was you? I thought it was spam!"],
+  ["off3","off","Unreachable. Rejected. Next.","Unreachable. Rejected. Next."],
+  ["max5","max","I blocked my own visa... again...","I blocked my own visa... again..."],
+  ["tia3","tia","Told you. Real phone. Real email. Check both.","Told you. Real phone. Real email. Check both."],
+  ["cp2","cp","Double-check your contact details, see krosz dot com. I'm a passport, not a switchboard!","Double-check your contact details, see krosz.com. I'm a passport, not a switchboard!"]
+ ],
+ "ann": {
+  "max1": "old SIM. nostalgic.",
+  "tia2": "SIM status: drawer",
+  "off1": "3 missed calls.",
+  "max3": "folder: ignore forever",
+  "off2": "it's the embassy.",
+  "max4": "'thought it was spam'",
+  "max5": "blocked his own visa",
+  "tia3": "Phone. Email. Both real.",
+  "cp2": "Not a switchboard."
+ },
+ "hook": ["PHONE ON FORM:","OLD SIM","EMBASSY CALLS:","3 TIMES"],
+ "hook_size": 150,
+ "ticker": "MAN GIVES OLD SIM AS CONTACT NUMBER   +++   EMBASSY CALLS 3 TIMES   +++   MAX: 'SPAM?'   +++   ",
+ "title": ["WRONG","NUMBER"],
+ "title_sub": "(the embassy called. thrice.)",
+ "freeze": "he blocked the embassy. twice.",
+ "stamp": ["NO ANSWER.","REJECTED."],
+ "teaser": "Next: The 'cool' email ID. (Max again.)",
+ "caption": "Rejection reason of the day: contact details that don't work. Max's number on the form: an old SIM in a drawer. 📵\nWrong or unreachable phone numbers and emails can cause delays or problems with an application. Double-check yours, tips on krosz.com.\nVisa rules vary by country. AI-generated animation.\n#visa #visarejection #indiantravel #krosz #travelmemes #passport"
+}
