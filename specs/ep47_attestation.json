@@ -1,0 +1,38 @@
+{
+ "title_ep": "Ep47 – documents not attested",
+ "lines": [
+  ["cp1","cp","Max is back. Some visas need attested documents. Max attested his own.","Max is back. Some visas need attested documents. Max attested his own."],
+  ["tia1","tia","Max, who stamped your degree certificate?","Max, who stamped your degree certificate?"],
+  ["max1","max","Me. I ordered a stamp online. Same day delivery.","Me. I ordered a stamp online. Same day delivery."],
+  ["tia2","tia","Attested means an official authority verifies it. Not you!","Attested means an official authority verifies it. Not you!"],
+  ["max2","max","But I stamped it very confidently, Tia.","But I stamped it very confidently, Tia."],
+  ["off1","off","Documents.","Documents."],
+  ["max3","max","Fully attested. Sealed with love and a purple stamp.","Fully attested. Sealed with love and a purple stamp."],
+  ["off2","off","Sir. This stamp says Best Dad Ever.","Sir. This stamp says Best Dad Ever."],
+  ["max4","max","It was the only one in stock!","It was the only one in stock!"],
+  ["off3","off","Documents not attested. Next.","Documents not attested. Next."],
+  ["max5","max","Confidence is not an authority, apparently...","Confidence is not an authority, apparently..."],
+  ["tia3","tia","Told you. Official attestation only. Zero DIY stamps.","Told you. Official attestation only. Zero DIY stamps."],
+  ["cp2","cp","Check document rules on krosz dot com. Stamp me again and I'm filing a complaint!","Check document rules on krosz.com. Stamp me again and I'm filing a complaint!"]
+ ],
+ "ann": {
+  "max1": "prime delivery: stamp",
+  "tia2": "bestie... no.",
+  "off1": "Day 6 of 'self-attested'.",
+  "max3": "seal: purple",
+  "off2": "dad ≠ authority",
+  "max4": "stock: 1 stamp",
+  "max5": "He trusted the stamp.",
+  "tia3": "Receipts: attached.",
+  "cp2": "I felt that stamp."
+ },
+ "hook": ["VISA RULE:","ATTEST DOCS","MAX'S ATTESTATION:","SELF-STAMPED"],
+ "hook_size": 120,
+ "ticker": "MAN STAMPS OWN DEGREE   +++   STAMP SAYS 'BEST DAD EVER'   +++   EMBASSY: 'PLEASE NO'   +++   ",
+ "title": ["STAMP","GAME?"],
+ "title_sub": "(the stamp was not official)",
+ "freeze": "stamp bought on a delivery app",
+ "stamp": ["NOT VALID.","NO VISA."],
+ "teaser": "Next: Another document disaster. (Max again.)",
+ "caption": "Rejection reason of the day: documents not attested. Some visas ask for attested papers. Max: self-stamped, 'Best Dad Ever'. 📑\nCheck document rules on krosz.com before you apply.\nVisa rules vary by country. AI-generated animation.\n#visa #visarejection #indiantravel #krosz #travelmemes #passport"
+}
