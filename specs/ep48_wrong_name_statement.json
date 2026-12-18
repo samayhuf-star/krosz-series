@@ -1,0 +1,38 @@
+{
+ "title_ep": "Ep48 – bank statement not in applicant's name",
+ "lines": [
+  ["cp1","cp","Max is back. His bank statement is rich. Sadly, it's not his.","Max is back. His bank statement is rich. Sadly, it's not his."],
+  ["tia1","tia","Max, whose account is this? It says Rohan.","Max, whose account is this? It says Rohan."],
+  ["max1","max","My cousin. We share vibes and funds.","My cousin. We share vibes and funds."],
+  ["tia2","tia","Funds must be yours. Not your cousin's, Max!","Funds must be yours. Not your cousin's, Max!"],
+  ["max2","max","But his balance is so confident, Tia.","But his balance is so confident, Tia."],
+  ["off1","off","Bank statement.","Bank statement."],
+  ["max3","max","Fully mine. Spiritually. Emotionally. Partly legally.","Fully mine. Spiritually. Emotionally. Partly legally."],
+  ["off2","off","Sir. The account holder is Rohan.","Sir. The account holder is Rohan."],
+  ["max4","max","Rohan is my brother from another mother!","Rohan is my brother from another mother!"],
+  ["off3","off","Funds not proven. Next.","Funds not proven. Next."],
+  ["max5","max","I borrowed his money. Not his name...","I borrowed his money. Not his name..."],
+  ["tia3","tia","Told you. Your name. Your account. Zero borrowed balances.","Told you. Your name. Your account. Zero borrowed balances."],
+  ["cp2","cp","Check funds rules on krosz dot com. I can't be your cousin's co-passport!","Check funds rules on krosz.com. I can't be your cousin's co-passport!"]
+ ],
+ "ann": {
+  "max1": "shared: vibes",
+  "tia2": "bestie... no.",
+  "off1": "Day 8 of 'borrowed funds'.",
+  "max3": "ownership: spiritual",
+  "off2": "name ≠ Max",
+  "max4": "brother: 'other mother'",
+  "max5": "He borrowed a balance.",
+  "tia3": "Receipts: attached.",
+  "cp2": "Not my cousin either."
+ },
+ "hook": ["VISA RULE:","YOUR FUNDS","MAX'S FUNDS:","COUSIN ROHAN'S"],
+ "hook_size": 120,
+ "ticker": "MAN SUBMITS COUSIN'S BALANCE   +++   ACCOUNT HOLDER: ROHAN   +++   MAX: 'WE'RE BASICALLY SAME'   +++   ",
+ "title": ["WHOSE","MONEY?"],
+ "title_sub": "(not Max's, apparently)",
+ "freeze": "statement name: Rohan. Not Max.",
+ "stamp": ["NOT YOURS.","NO VISA."],
+ "teaser": "Next: Another money mystery. (Max again.)",
+ "caption": "Rejection reason of the day: bank statement not in the applicant's name. Funds proof usually has to show your own account. Max: submitted his cousin Rohan's balance. 💸\nCheck funds rules on krosz.com before you apply.\nVisa rules vary by country. AI-generated animation.\n#visa #visarejection #indiantravel #krosz #travelmemes #passport"
+}
