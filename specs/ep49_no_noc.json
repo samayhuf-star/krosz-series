@@ -1,0 +1,38 @@
+{
+ "title_ep": "Ep49 – no employer NOC / leave letter",
+ "lines": [
+  ["cp1","cp","Max wants a month off. His boss doesn't know yet.","Max wants a month off. His boss doesn't know yet."],
+  ["tia1","tia","Max, where's your employer NOC? Leave letter?","Max, where's your employer NOC? Leave letter?"],
+  ["max1","max","Boss left me on seen. That's consent.","Boss left me on seen. That's consent."],
+  ["tia2","tia","Blue ticks are not a signature, Max.","Blue ticks are not a signature, Max."],
+  ["max2","max","He reacted with a thumbs up once. In 2023.","He reacted with a thumbs up once. In 2023."],
+  ["off1","off","Employer letter.","Employer letter."],
+  ["max3","max","Attached. A screenshot of his 'ok'.","Attached. A screenshot of his 'ok'."],
+  ["off2","off","Sir. This is a pizza coupon chat.","Sir. This is a pizza coupon chat."],
+  ["max4","max","Same boss! He's multitalented!","Same boss! He's multitalented!"],
+  ["off3","off","Leave unproven. Next.","Leave unproven. Next."],
+  ["max5","max","I'll just resign. Mentally. Quietly...","I'll just resign. Mentally. Quietly..."],
+  ["tia3","tia","Told you. Ask HR. In writing. Like adults.","Told you. Ask HR. In writing. Like adults."],
+  ["cp2","cp","Check the paperwork list on krosz dot com. I can't sign leave, I'm just a passport with commitment issues!","Check the paperwork list on krosz.com. I can't sign leave, I'm just a passport with commitment issues!"]
+ ],
+ "ann": {
+  "max1": "seen = approved?",
+  "tia2": "blue ticks ≠ NOC",
+  "off1": "Day 3 of 'boss said ok'.",
+  "max3": "proof: screenshot",
+  "off2": "chat: pizza coupons",
+  "max4": "boss: multitalented",
+  "max5": "Quit. Mentally.",
+  "tia3": "Receipts: in writing.",
+  "cp2": "No leave. Just luggage."
+ },
+ "hook": ["VISA RULE:","BOSS LETTER","MAX'S LETTER:","A THUMBS UP"],
+ "hook_size": 120,
+ "ticker": "MAN USES 'SEEN' AS LEAVE APPROVAL   +++   NOC: A THUMBS UP EMOJI   +++   BOSS: 'WHO IS MAX?'   +++   ",
+ "title": ["BOSS SAID","OK??"],
+ "title_sub": "(he left Max on seen)",
+ "freeze": "employer letter: a thumbs up",
+ "stamp": ["NO LETTER.","NO VISA."],
+ "teaser": "Next: Another paperwork plot twist. (Max again.)",
+ "caption": "Rejection reason of the day: no employer letter / NOC or leave proof. Many visas ask you to show you have a job to return to, with approved leave. Max: submitted a thumbs-up emoji from his boss. 👍\nCheck the document checklist on krosz.com before you apply.\nVisa rules vary by country. AI-generated animation.\n#visa #visarejection #indiantravel #krosz #travelmemes #passport"
+}
