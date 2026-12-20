@@ -1,0 +1,114 @@
+{
+ "title_ep": "Ep50 – old passports",
+ "lines": [
+  [
+   "cp1",
+   "cp",
+   "Max is back. Embassy wants his old passports. Max made coasters.",
+   "Max is back. Embassy wants his old passports. Max made coasters."
+  ],
+  [
+   "tia1",
+   "tia",
+   "Max. Where are your previous passports?",
+   "Max. Where are your previous passports?"
+  ],
+  [
+   "max1",
+   "max",
+   "Old passports are the past, Tia. I'm moving on.",
+   "Old passports are the past, Tia. I'm moving on."
+  ],
+  [
+   "tia2",
+   "tia",
+   "They show your travel history! Not your ex!",
+   "They show your travel history! Not your ex!"
+  ],
+  [
+   "max2",
+   "max",
+   "...One became a coaster. One is a fan.",
+   "...One became a coaster. One is a fan."
+  ],
+  [
+   "off1",
+   "off",
+   "Previous passports. Please.",
+   "Previous passports. Please."
+  ],
+  [
+   "max3",
+   "max",
+   "Here. Slightly stained. Very aesthetic.",
+   "Here. Slightly stained. Very aesthetic."
+  ],
+  [
+   "off2",
+   "off",
+   "Sir. Where is the travel history?",
+   "Sir. Where is the travel history?"
+  ],
+  [
+   "max4",
+   "max",
+   "It's in my heart! And a chai ring!",
+   "It's in my heart! And a chai ring!"
+  ],
+  [
+   "off3",
+   "off",
+   "History missing. Application rejected.",
+   "History missing. Application rejected."
+  ],
+  [
+   "max5",
+   "max",
+   "But the coaster worked so well...",
+   "But the coaster worked so well..."
+  ],
+  [
+   "tia3",
+   "tia",
+   "Keep old passports. Coasters are not documents.",
+   "Keep old passports. Coasters are not documents."
+  ],
+  [
+   "cp2",
+   "cp",
+   "Old passports matter. Check krosz dot com. I'm a passport, not a coaster!",
+   "Old passports matter. Check krosz.com. I'm a passport, not a coaster!"
+  ]
+ ],
+ "ann": {
+  "max1": "moving on (badly)",
+  "tia2": "bestie... what?",
+  "off1": "Day 12 of 'tomorrow'.",
+  "max3": "aesthetic: 10/10",
+  "off2": "coaster ≠ proof",
+  "max4": "chai ring = stamp",
+  "max5": "He loved that coaster.",
+  "tia3": "Receipts: attached.",
+  "cp2": "I have seen things."
+ },
+ "hook": [
+  "VISA RULE:",
+  "OLD PASSPORT",
+  "MAX'S OLD ONE:",
+  "A COASTER"
+ ],
+ "hook_size": 120,
+ "ticker": "MAN TURNS OLD PASSPORTS INTO COASTERS   +++   CALLS IT 'RECYCLING'   +++   EMBASSY: 'WHERE IS THE HISTORY'   +++   ",
+ "title": [
+  "OLD",
+  "PASSPORTS"
+ ],
+ "title_sub": "(now a coaster)",
+ "freeze": "he made coasters from passports",
+ "stamp": [
+  "NO HISTORY",
+  "NO VISA."
+ ],
+ "teaser": "Next: The 'creative' cover story. (Max again.)",
+ "caption": "Rejection reason of the day: previous passports not shown. Many embassies ask for old passports to see your travel history. Max made coasters. ☕\nCheck the document rules on krosz.com before you apply.\nVisa rules vary by country. AI-generated animation.\n#visa #visarejection #indiantravel #krosz #travelmemes #passport"
+}
