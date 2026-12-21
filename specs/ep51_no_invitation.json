@@ -1,0 +1,114 @@
+{
+ "title_ep": "Ep51 – no invitation letter",
+ "lines": [
+  [
+   "cp1",
+   "cp",
+   "Max is back. Visit visa needs an invite. Max's invite: a two A M text.",
+   "Max is back. Visit visa needs an invite. Max's invite: a 2 a.m. text."
+  ],
+  [
+   "tia1",
+   "tia",
+   "Max. Where is your invitation letter?",
+   "Max. Where is your invitation letter?"
+  ],
+  [
+   "max1",
+   "max",
+   "Right here. Marco texted, come over bro.",
+   "Right here. Marco texted, come over bro."
+  ],
+  [
+   "tia2",
+   "tia",
+   "That's a text! Not an invitation letter!",
+   "That's a text! Not an invitation letter!"
+  ],
+  [
+   "max2",
+   "max",
+   "...He added a party emoji. Very official.",
+   "...He added a party emoji. Very official."
+  ],
+  [
+   "off1",
+   "off",
+   "Invitation letter.",
+   "Invitation letter."
+  ],
+  [
+   "max3",
+   "max",
+   "Scroll up. Past the memes. There.",
+   "Scroll up. Past the memes. There."
+  ],
+  [
+   "off2",
+   "off",
+   "Sir. Who is Marco, and where does he live?",
+   "Sir. Who is Marco, and where does he live?"
+  ],
+  [
+   "max4",
+   "max",
+   "Somewhere with good Wi-Fi!",
+   "Somewhere with good Wi-Fi!"
+  ],
+  [
+   "off3",
+   "off",
+   "No invitation. Application rejected.",
+   "No invitation. Application rejected."
+  ],
+  [
+   "max5",
+   "max",
+   "But he said bro. Twice...",
+   "But he said bro. Twice..."
+  ],
+  [
+   "tia3",
+   "tia",
+   "Get a signed letter. Name, address, dates.",
+   "Get a signed letter. Name, address, dates."
+  ],
+  [
+   "cp2",
+   "cp",
+   "Visit invite needed? Check krosz dot com. I'm a passport, not a plus one!",
+   "Visit invite needed? Check krosz.com. I'm a passport, not a plus one!"
+  ]
+ ],
+ "ann": {
+  "max1": "sender: Marco",
+  "tia2": "bestie... what?",
+  "off1": "Day 13 of 'tomorrow'.",
+  "max3": "412 memes later",
+  "off2": "Marco: last seen 2023",
+  "max4": "address: vibes",
+  "max5": "Bro code ≠ visa code",
+  "tia3": "Receipts: attached.",
+  "cp2": "I have seen things."
+ },
+ "hook": [
+  "VISIT VISA NEEDS:",
+  "AN INVITE",
+  "MAX'S INVITE:",
+  "A 2AM TEXT"
+ ],
+ "hook_size": 150,
+ "ticker": "MAN SUBMITS 2 A.M. TEXT AS INVITATION LETTER   +++   CALLS IT 'LEGALLY BRO'   +++   EMBASSY: 'WHO IS MARCO'   +++   ",
+ "title": [
+  "WHO IS",
+  "MARCO?"
+ ],
+ "title_sub": "(asking for the embassy)",
+ "freeze": "his invite was a 2 a.m. text",
+ "stamp": [
+  "NO INVITE.",
+  "NO VISA."
+ ],
+ "teaser": "Next: Another paperwork disaster. (Max again.)",
+ "caption": "Rejection reason of the day: no proper invitation letter. Visiting a friend or going for business? Many visas want a real letter from your host. Max sent a 2 a.m. \"come over bro\" text. 📱\nCheck the document rules on krosz.com before you apply.\nVisa rules vary by country. AI-generated animation.\n#visa #visarejection #indiantravel #krosz #travelmemes #passport"
+}
