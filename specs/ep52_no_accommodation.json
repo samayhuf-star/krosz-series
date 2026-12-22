@@ -1,0 +1,39 @@
+{
+ "title_ep": "Ep52 – no proof of accommodation",
+ "lines": [
+  ["cp1","cp","Max is back. Visa needs proof of stay. Max's stay: an airport bench.","Max is back. Visa needs proof of stay. Max's stay: an airport bench."],
+  ["tia1","tia","Max. Where will you sleep on this trip?","Max. Where will you sleep on this trip?"],
+  ["max1","max","Terminal two. Bench by gate nine. Prime location.","Terminal 2. Bench by gate 9. Prime location."],
+  ["tia2","tia","That's not accommodation! That's a sleepover with strangers!","That's not accommodation! That's a sleepover with strangers!"],
+  ["max2","max","...It has free Wi-Fi, Tia. Free.","...It has free Wi-Fi, Tia. Free."],
+  ["off1","off","Accommodation proof.","Accommodation proof."],
+  ["max3","max","Here. Bench photo. Pillow is my backpack.","Here. Bench photo. Pillow is my backpack."],
+  ["off2","off","Sir. Where is the hotel address?","Sir. Where is the hotel address?"],
+  ["max4","max","Gate nine. Near the vending machine!","Gate 9. Near the vending machine!"],
+  ["off3","off","No address. Application rejected.","No address. Application rejected."],
+  ["max5","max","But the bench has a great view...","But the bench has a great view..."],
+  ["tia3","tia","Get a real booking. Name, address, dates.","Get a real booking. Name, address, dates."],
+  ["cp2","cp","Need stay proof? Check krosz dot com. I'm a passport, not a pillow!","Need stay proof? Check krosz.com. I'm a passport, not a pillow!"]
+ ],
+ "ann": {
+  "max1": "5-star: gate 9",
+  "tia2": "bestie... what?",
+  "off1": "Day 14 of 'tomorrow'.",
+  "max3": "pillow: backpack",
+  "off2": "address: a bench",
+  "max4": "landmark: snack machine",
+  "max5": "Review: 4.2 stars",
+  "tia3": "Receipts: attached.",
+  "cp2": "I have seen things."
+ },
+ "hook": ["VISA NEEDS:","PROOF OF STAY","MAX'S STAY:","AIRPORT BENCH"],
+ "hook_size": 120,
+ "ticker": "MAN LISTS AIRPORT BENCH AS HOTEL   +++   CALLS IT 'MINIMALIST LIVING'   +++   EMBASSY: 'WHERE IS THE ADDRESS'   +++   ",
+ "title": ["WHERE", "TO SLEEP?"],
+ "title_sub": "(asking for the embassy)",
+ "freeze": "his hotel is an airport bench",
+ "stamp": ["NO STAY.", "NO VISA."],
+ "teaser": "Next: Another paperwork disaster. (Max again.)",
+ "caption": "Rejection reason of the day: no proof of accommodation. Many visas ask where you'll stay: a booking, an address, dates. Max listed an airport bench. 🛏️\nCheck the document rules on krosz.com before you apply.\nVisa rules vary by country. AI-generated animation.\n#visa #visarejection #indiantravel #krosz #travelmemes #passport",
+ "_note": "hook_size 120 because big text 'AIRPORT BENCH' / 'PROOF OF STAY' > 12 chars"
+}
