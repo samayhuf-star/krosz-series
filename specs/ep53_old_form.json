@@ -1,0 +1,28 @@
+{
+ "title_ep": "Ep53 – outdated application form",
+ "lines": [
+  ["cp1","cp","Max is back. Visa needs the current form. Max's form: from 2016.","Max is back. Visa needs the current form. Max's form: from 2016."],
+  ["tia1","tia","Max. Where did you get that application form?","Max. Where did you get that application form?"],
+  ["max1","max","A travel blog. Very trusted. Last updated in 2016.","A travel blog. Very trusted. Last updated in 2016."],
+  ["tia2","tia","Forms change! You downloaded a fossil!","Forms change! You downloaded a fossil!"],
+  ["max2","max","...It still has all the same boxes, Tia.","...It still has all the same boxes, Tia."],
+  ["off1","off","Application form.","Application form."],
+  ["max3","max","Fresh. Vintage. Slightly crispy.","Fresh. Vintage. Slightly crispy."],
+  ["off2","off","Sir. This form version is not accepted anymore.","Sir. This form version is not accepted anymore."],
+  ["max4","max","But it's a classic! Collectors love it!","But it's a classic! Collectors love it!"],
+  ["off3","off","Wrong form. Next.","Wrong form. Next."],
+  ["max5","max","The blog said it was fine...","The blog said it was fine..."],
+  ["tia3","tia","Always download from the official site.","Always download from the official site."],
+  ["cp2","cp","Get the right form via krosz dot com. I'm a passport, not an antique shop!","Get the right form via krosz.com. I'm a passport, not an antique shop!"]
+ ],
+ "ann": {"max1":"source: some blog","tia2":"bestie... what?","off1":"Day 15 of 'tomorrow'.","max3":"vintage drip","off2":"version: ancient","max4":"classic = valid (disputed)","max5":"He trusted a blog.","tia3":"Receipts: attached.","cp2":"I have seen things."},
+ "hook": ["VISA NEEDS:","CURRENT FORM","MAX'S FORM:","FROM 2016"],
+ "hook_size": 120,
+ "ticker": "MAN SUBMITS 2016 VISA FORM   +++   CALLS IT 'VINTAGE'   +++   EMBASSY: 'WRONG VERSION'   +++   ",
+ "title": ["OLD", "FORM?"],
+ "title_sub": "(it's a collector's item)",
+ "freeze": "his form is older than his phone",
+ "stamp": ["OLD FORM.","NO VISA."],
+ "teaser": "Next: Another paperwork disaster. (Max again.)",
+ "caption": "Rejection reason of the day: outdated application form. Forms get updated, so always download the current one from the official source. Max used a 2016 blog version. 📄\nCheck the document rules on krosz.com before you apply.\nVisa rules vary by country. AI-generated animation.\n#visa #visarejection #indiantravel #krosz #travelmemes #passport"
+}
