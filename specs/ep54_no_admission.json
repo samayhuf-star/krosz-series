@@ -1,0 +1,28 @@
+{
+ "title_ep": "Ep54 – no admission letter",
+ "lines": [
+  ["cp1","cp","Max is back. Student visa needs an offer letter. Max has a DM.","Max is back. Student visa needs an offer letter. Max has a DM."],
+  ["tia1","tia","Max. Where is your university admission letter?","Max. Where is your university admission letter?"],
+  ["max1","max","My friend messaged: 'bro you got in'. Basically official.","My friend messaged: 'bro you got in'. Basically official."],
+  ["tia2","tia","A friend's DM is not a university seal!","A friend's DM is not a university seal!"],
+  ["max2","max","...He used three fire emojis, Tia.","...He used three fire emojis, Tia."],
+  ["off1","off","Admission letter.","Admission letter."],
+  ["max3","max","Screenshot. Slightly cropped. Very emotional.","Screenshot. Slightly cropped. Very emotional."],
+  ["off2","off","Sir. This is a chat, not a university letter.","Sir. This is a chat, not a university letter."],
+  ["max4","max","But he said 'congrats'! With a trophy!","But he said 'congrats'! With a trophy!"],
+  ["off3","off","No proof. Next.","No proof. Next."],
+  ["max5","max","I was already picking my hostel room...","I was already picking my hostel room..."],
+  ["tia3","tia","Get the real letter. From the university.","Get the real letter. From the university."],
+  ["cp2","cp","Check student visa documents on krosz dot com. I'm a passport, not a group chat!","Check student visa documents on krosz.com. I'm a passport, not a group chat!"]
+ ],
+ "ann": {"max1":"proof: vibes + DM","tia2":"bestie... what?","off1":"Day 16 of 'tomorrow'.","max3":"cropped = confidential","off2":"chat ≠ letter","max4":"trophy emoji = valid (disputed)","max5":"He trusted a DM.","tia3":"Receipts: attached.","cp2":"I have seen things."},
+ "hook": ["STUDENT VISA:","OFFER LETTER","MAX'S PROOF:","FRIEND'S DM"],
+ "hook_size": 120,
+ "ticker": "MAN SUBMITS FRIEND'S DM AS ADMISSION LETTER   +++   CALLS IT 'BASICALLY OFFICIAL'   +++   EMBASSY: 'NO'   +++   ",
+ "title": ["NO", "LETTER?"],
+ "title_sub": "(just a DM and 3 fire emojis)",
+ "freeze": "admission proof: a friend's DM",
+ "stamp": ["NO PROOF.","NO VISA."],
+ "teaser": "Next: Another paperwork disaster. (Max again.)",
+ "caption": "Rejection reason of the day: no proof of admission for a student visa. You need the official offer or admission letter from the institution. Max brought a friend's DM with three fire emojis. 🔥🔥🔥\nCheck the student visa document rules on krosz.com before you apply.\nVisa rules vary by country. AI-generated animation.\n#visa #visarejection #studentvisa #indiantravel #krosz #travelmemes #passport"
+}
